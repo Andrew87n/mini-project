@@ -1,0 +1,52 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Перший пост",
+      "content": "Текст першого поста"
+    },
+    {
+      "title": "qwerty",
+      "content": "qwerty, qwerty",
+      "id": "AXbC37rPvz0"
+    },
+    {
+      "title": "qwarty",
+      "content": "totois",
+      "id": "WE4U7GknGDQ"
+    },
+    {
+      "title": "хельоу",
+      "content": "хельоу сашу, ві міт еген",
+      "id": "G6c4KBgKYhw"
+    },
+    {
+      "title": "dfghjkl",
+      "content": "asdfghjkl;",
+      "id": "zl2KeqhhOoU"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "postId": 1,
+      "text": "Крутий пост!"
+    },
+    {
+      "postId": null,
+      "text": "qwertyuiop[",
+      "id": "ofzve-VD2c4"
+    },
+    {
+      "postId": "G6c4KBgKYhw",
+      "text": "ап",
+      "id": "f7XgghJ5_QQ"
+    },
+    {
+      "postId": "G6c4KBgKYhw",
+      "text": "дщд",
+      "id": "mamWK8lfMjc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
